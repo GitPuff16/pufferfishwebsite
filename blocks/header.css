@@ -36,7 +36,7 @@
 .nav__list-circle {
     margin: 5px 0;
     height: 25px;
-    width: 130px;
+    width: 120px;
     background-color: #51aadd;
     border-radius: 10px;
     display: flex;
@@ -46,6 +46,7 @@
 
 .nav__list-item {
     text-decoration: none;
+    font-size: 16px;
 }
 
 .nav__list-link {
@@ -54,12 +55,12 @@
 }
 
 @media (max-width: 1000px) {
-    .nav__list {
+    .nav__list-item {
         font-size: 12px;
     }
 
     .nav__list-circle {
-        width: 110px;
+        width: 100px;
     }
 }
 
@@ -75,7 +76,7 @@
     }
 
     .header__title {
-        font-size: 36px;
+        font-size: 32px;
         margin: 16px 0 0;
         text-align: center;
     }
