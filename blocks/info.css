@@ -58,6 +58,12 @@
     height: 2px;
 }
 
+.info__widget {
+    width: 600px;
+    height: 167px;
+    margin: 16px 0 0;
+}
+
 @media (max-width: 800px) {
     .info {
         height: fit-content;
@@ -77,6 +83,11 @@
 
     .info__line-small {
         width: 45%
+    }
+
+    .info__widget {
+        width: 100%;
+        height: auto;
     }
 }
 

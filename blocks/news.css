@@ -3,7 +3,7 @@
     display: flex;
     align-items: center;
     flex-direction: column;
-    height: 500px;
+    height: 700px;
     padding: 20px;
 }
 
@@ -24,8 +24,30 @@
     margin: 16px 0 0;
 }
 
+.news__image {
+    width: 600px;
+    height: 400px;
+    margin: 16px 0 0;
+}
+
+.news__widget {
+    width: 600px;
+    height: 167px;
+    margin: 16px 0 0;
+}
+
 @media (max-width: 800px) {
     .news__video {
         width: fit-content;
+    }
+    
+    .news__image {
+        width: 100%;
+        height: auto;
+    }
+
+    .news__widget {
+        width: 100%;
+        height: auto;
     }
 }
